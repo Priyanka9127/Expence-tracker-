@@ -1,0 +1,10 @@
+app.py
+requirements.txt
+Dockerfile
+Procfile
+railway.json
+venv/
+.git
+.gitignore
+README.md
+instance/
